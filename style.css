@@ -312,6 +312,13 @@ body::-webkit-scrollbar-thumb{
   letter-spacing:.28em; text-transform:uppercase; color:#b8d4f2;
   margin-top:.35rem;
 }
+.card-time{
+  margin-top:.8rem;
+  font-family: var(--caps); font-size:.68rem;
+  letter-spacing:.22em; text-transform:uppercase;
+  color: var(--gold);
+  text-shadow: 0 0 14px rgba(243,223,174,.35);
+}
 .card-rule{
   width:46px; height:1px; margin:1.15rem auto;
   background: linear-gradient(90deg, transparent, rgba(159,212,255,.8), transparent);
