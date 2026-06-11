@@ -483,7 +483,7 @@ lock.addEventListener('pointerdown', unlock);
    Countdown — to the first reception, 4 July 2026, Dhone
    ────────────────────────────────────────────────────────── */
 
-const TARGET = new Date('2026-07-04T18:00:00+05:30').getTime();
+const TARGET = new Date('2026-07-04T18:30:00+05:30').getTime();
 const cdEls = ['cd-d', 'cd-h', 'cd-m', 'cd-s'].map(id => document.getElementById(id));
 
 function tickCountdown(){
